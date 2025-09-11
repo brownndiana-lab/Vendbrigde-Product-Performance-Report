@@ -1,7 +1,8 @@
 # Product Performance Analysis
 
 ### Project Overview
-<img width="679" height="477" alt="image" src="https://github.com/user-attachments/assets/ac6a3536-8571-4cff-a43b-54bfa9b684f9" />
+<img width="679" height="787" alt="image" src="https://github.com/user-attachments/assets/acbda852-1d2e-4702-85ed-cca2f5afba4b" />
+
 
 
 This report presents a data-driven analysis of Vendbridge’s mobile application performance, highlighting user engagement, installation trends, transaction metrics, and uninstall patterns across different regions and devices. Key insights indicate strong user adoption with over 5.4M installs and 3.4M sign-ups, primarily driven by Android users and the US region. However, retention remains an area of concern, especially with notable uninstall volumes in key markets.
