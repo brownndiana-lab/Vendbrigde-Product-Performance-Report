@@ -1,6 +1,8 @@
 # Product Performance Analysis
 
 ### Project Overview
+<img width="679" height="477" alt="image" src="https://github.com/user-attachments/assets/ac6a3536-8571-4cff-a43b-54bfa9b684f9" />
+
 
 This report presents a data-driven analysis of Vendbridge’s mobile application performance, highlighting user engagement, installation trends, transaction metrics, and uninstall patterns across different regions and devices. Key insights indicate strong user adoption with over 5.4M installs and 3.4M sign-ups, primarily driven by Android users and the US region. However, retention remains an area of concern, especially with notable uninstall volumes in key markets.
 
@@ -24,8 +26,8 @@ The data preparation involved the following
 The EDA focused on Key performance metrics (KPIs) such as daily active users (DAUs), installation rates, user sign-up figures, transaction counts, in order  to assess VendBridge's reception and impact. The exploratrory data analysis gave answers to questions such as;
 
 - Total daily active users(DAUs)
-  
-- Total installation rates
+
+- Total installation rates  
 - Total user sign-ups
 - Total transaction counts
 
